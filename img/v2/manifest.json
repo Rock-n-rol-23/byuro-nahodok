@@ -1,0 +1,158 @@
+{
+ "set": "v2",
+ "passengers": {
+  "musician": {
+   "wait": "p-musician-wait.webp",
+   "happy": "p-musician-happy.webp",
+   "angry": "p-musician-angry.webp",
+   "w": 448,
+   "h": 640
+  },
+  "photographer": {
+   "wait": "p-photographer-wait.webp",
+   "happy": "p-photographer-happy.webp",
+   "angry": "p-photographer-angry.webp",
+   "w": 448,
+   "h": 640
+  },
+  "conductor": {
+   "wait": "p-conductor-wait.webp",
+   "happy": "p-conductor-happy.webp",
+   "angry": "p-conductor-angry.webp",
+   "w": 448,
+   "h": 640
+  },
+  "professor": {
+   "wait": "p-professor-wait.webp",
+   "happy": "p-professor-happy.webp",
+   "angry": "p-professor-angry.webp",
+   "w": 448,
+   "h": 640
+  },
+  "girl": {
+   "wait": "p-girl-wait.webp",
+   "happy": "p-girl-happy.webp",
+   "angry": "p-girl-angry.webp",
+   "w": 448,
+   "h": 640
+  },
+  "porter": {
+   "wait": "p-porter-wait.webp",
+   "happy": "p-porter-happy.webp",
+   "angry": "p-porter-angry.webp",
+   "w": 448,
+   "h": 640
+  },
+  "grandma": {
+   "wait": "p-grandma-wait.webp",
+   "happy": "p-grandma-happy.webp",
+   "angry": "p-grandma-angry.webp",
+   "w": 448,
+   "h": 640
+  },
+  "postman": {
+   "wait": "p-postman-wait.webp",
+   "happy": "p-postman-happy.webp",
+   "angry": "p-postman-angry.webp",
+   "w": 448,
+   "h": 640
+  },
+  "actress": {
+   "wait": "p-actress-wait.webp",
+   "happy": "p-actress-happy.webp",
+   "angry": "p-actress-angry.webp",
+   "w": 448,
+   "h": 640
+  },
+  "chef": {
+   "wait": "p-chef-wait.webp",
+   "happy": "p-chef-happy.webp",
+   "angry": "p-chef-angry.webp",
+   "w": 448,
+   "h": 640
+  },
+  "newsboy": {
+   "wait": "p-newsboy-wait.webp",
+   "happy": "p-newsboy-happy.webp",
+   "angry": "p-newsboy-angry.webp",
+   "w": 448,
+   "h": 640
+  },
+  "aviator": {
+   "wait": "p-aviator-wait.webp",
+   "happy": "p-aviator-happy.webp",
+   "angry": "p-aviator-angry.webp",
+   "w": 448,
+   "h": 640
+  }
+ },
+ "items": [
+  "suitcase",
+  "camera",
+  "umbrella",
+  "guitar",
+  "hat",
+  "teapot",
+  "book",
+  "clock"
+ ],
+ "scene": {
+  "sky": "bg-sky.webp",
+  "full": "bg-full.webp",
+  "train": {
+   "src": "bg-train.webp",
+   "w": 1600,
+   "h": 514
+  },
+  "platform": {
+   "src": "bg-platform.webp",
+   "w": 1080,
+   "h": 1346,
+   "lamps": [
+    [
+     0.1314,
+     0.0977
+    ],
+    [
+     0.5004,
+     0.0977
+    ],
+    [
+     0.8682,
+     0.0977
+    ]
+   ]
+  },
+  "desk": "desk-top.webp",
+  "felt": "tex-felt.webp",
+  "wood": "tex-wood.webp"
+ },
+ "proofs": {
+  "film": "e-film.webp",
+  "ticket": "e-ticket.webp",
+  "photo": "e-photo.webp",
+  "ledger": "e-ledger.webp",
+  "suitcase": "e-suitcase-open.webp",
+  "note": "e-note.webp",
+  "key": "e-key.webp",
+  "coin": "e-coin.webp",
+  "button": "e-button.webp"
+ },
+ "bureau": {
+  "lamp": "f-lamp.webp",
+  "plate": "f-plate.webp",
+  "stamp": "f-stamp.webp",
+  "bell": "f-bell.webp",
+  "radio": "f-radio.webp",
+  "lantern": "f-lantern.webp",
+  "cat": "f-cat.webp",
+  "room": "bureau-room.webp",
+  "clock": "ui-clock.webp"
+ },
+ "ui": {
+  "plate": "ui-plate.webp",
+  "sign": "ui-sign.webp",
+  "tag": "ui-tag.webp",
+  "frame": "frame-window.webp"
+ }
+}
